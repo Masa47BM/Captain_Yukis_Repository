@@ -1,0 +1,2 @@
+# Captain_Yukis_Repository
+我らがキャプテンYuki Itoに捧げるリポジトリ
